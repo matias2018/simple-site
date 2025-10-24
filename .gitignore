@@ -1,0 +1,147 @@
+# GitHub Copilot
+# Common .gitignore for most projects
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Runtime / temp files
+tmp/
+temp/
+*.tmp
+*.swp
+*.swo
+
+# Environment / secrets
+.env
+.env.*.local
+.env.local
+.env.production
+*.pem
+*.key
+
+# Node
+node_modules/
+.npm/
+.npmrc.local
+package-lock.json # remove if you prefer to commit lockfile
+yarn.lock         # remove if you prefer to commit lockfile
+.pnpm-store/
+
+# Build outputs
+dist/
+build/
+out/
+coverage/
+*.tgz
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+venv/
+.env/
+.venv/
+pip-wheel-metadata/
+*.egg-info/
+build/
+dist/
+
+# Java
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.iml
+
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.pdb
+
+# Go
+bin/
+*.exe
+*.test
+vendor/
+
+# Rust
+/target/
+/**/*.rs.bk
+
+# Ruby
+*.gem
+*.rbc
+.bundle/
+vendor/bundle/
+log/
+tmp/
+coverage/
+spec/reports/
+
+# PHP / Composer
+/vendor/
+composer.lock # remove if you prefer to commit lockfile
+
+# JavaScript frameworks / meta-build tools
+.next/
+.nuxt/
+.ember-cli/
+.parcel-cache/
+.cache/
+.svelte-kit/
+.vite/
+.public/build/
+
+# Docker
+docker-compose.override.yml
+.env.docker
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+crash.log
+
+# IDEs / editors
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+*.code-workspace
+
+# Keys and certificates
+*.crt
+*.csr
+*.key
+*.pfx
+
+# Misc
+*.sqlite3
+*.db
+*.bak
+*.backup
+*.old
+*.md
+
+# Lockfiles that you might want to ignore (uncomment if desired)
+# package-lock.json
+# yarn.lock
+# composer.lock
+
+# End of file

@@ -1,0 +1,66 @@
+:root {
+    /* cores principais */
+    --primary-color: #27ae60;
+    --secondary-color: #229954;
+    --boby: #fff;
+    --text-color: #505050;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background: rgba(255, 0, 0, 0.1);
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-color);
+}
+
+.navbar {
+    background: var(--primary-color);
+    height: 90px;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 33px;
+}
+
+
+.nav-menu {
+ display: flex;
+ text-transform: uppercase;
+ gap: 2rem;
+}
+
+.nav-items {
+    list-style: none;
+    position: relative;
+}
+
+.nav-items::after {
+    content: '';
+    height: 4px;
+    width: 0;
+    background: yellow;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    transition: width 0.3s ease-in-out;
+} 
+
+.nav-items:hover::after {
+    width: 100%;
+}
+
+.nav-items a {
+    text-decoration: none;
+    color: var(--boby);  
+    font-size: 25px;
+    font-weight: 700;
+    
+}
